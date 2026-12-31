@@ -6,12 +6,12 @@
   "funding_url": "https://www.paypal.com/donate/?hosted_button_id=8DYLB6ZYYDG7Y",
   "images": {
     "esp32-wifi-firmware": {
-      "size": 1884816,
+      "size": 1884880,
       "offset": "0x10000",
       "path": "esp32/wifi/firmware.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "39015908f00866a10906020c8a3c55b43f350312700ab6f3e56d082f65f8e632"
+        "value": "7d43abfae294c4593817d0a5901148a92e28614f65ea64503d9db57517b2a799"
       }
     },
     "esp32-wifi-4m-filesystem": {
@@ -20,7 +20,7 @@
       "path": "esp32/wifi/4m/littlefs.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "736c26bce4ca9f33247cfef72535358ee53d425b515ec02596678fc1e2f76e30"
+        "value": "ef131ad60eb1ccfa5c6702b3c7cf6991a4e1e78c17857dd48f63bf2843523a37"
       }
     },
     "esp32-4m-partitions": {
@@ -51,30 +51,30 @@
       }
     },
     "esp32-bt-firmware": {
-      "size": 1675200,
+      "size": 1675264,
       "offset": "0x10000",
       "path": "esp32/bt/firmware.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "fb4464728bd8861b69df2d55a0efc76caf0100cb3d02d99ea0cbb5a121a46092"
+        "value": "dcddb2e8b0d314fa30ac742dbedd4c61bb8290ea4386d804a4ab339e126c8ea1"
       }
     },
     "esp32-noradio-firmware": {
-      "size": 1074064,
+      "size": 1074128,
       "offset": "0x10000",
       "path": "esp32/noradio/firmware.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "8e418d91158a4bd8e873b3c4c8adc7d750a7300ec0b97cdf5522a53c8c3bcb55"
+        "value": "607e83e0576317de7e44eb97b5cc15e4054c5642eca72da11e84b268abd7b5cd"
       }
     },
     "esp32s3-wifi-firmware": {
-      "size": 2152848,
+      "size": 2152896,
       "offset": "0x10000",
       "path": "esp32s3/wifi/firmware.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "3cfb73460ec12461e0c42b03d8aa25881425aa9e770fb2efb860feebbb67cec4"
+        "value": "b62dba206455440d62bbd2a687b478181e7b7afc427d9344e2cc30c24b2a08a1"
       }
     },
     "esp32s3-wifi-4m-filesystem": {
@@ -83,7 +83,7 @@
       "path": "esp32s3/wifi/4m/littlefs.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "73ee73f2e4bcf3c5751b83b665cb3df42fcae5297c63938cfd01ccfaf56aa346"
+        "value": "06a8bacc7e8882100f68fa520ec4eebcbb5c5851623c12ddd23874f5c177ae14"
       }
     },
     "esp32s3-4m-partitions": {
@@ -114,21 +114,21 @@
       }
     },
     "esp32s3-noradio-firmware": {
-      "size": 1256064,
+      "size": 1256128,
       "offset": "0x10000",
       "path": "esp32s3/noradio/firmware.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "23515e895f66cf9a85d18752c43c9e326c60e9259e6285fdc2c562124b25b30f"
+        "value": "005f9b66000305d67fe4af099b75a5bd54ab9d0374bb49c3bcd6bc6b5c5d94d9"
       }
     },
     "esp32s3-wifi-octalpsram-firmware": {
-      "size": 2155232,
+      "size": 2155280,
       "offset": "0x10000",
       "path": "esp32s3/wifi-octalpsram/firmware.bin",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "1bfb7ee6df657b8ccb03ed476017febb450fb32cd26c6f1b032632b579eaba40"
+        "value": "92ccca073392bb6df7b3aed58e9a72b20cff88bc817761d9b9953c868b173359"
       }
     }
   },
@@ -163,51 +163,51 @@
   },
   "addrinfo": {
     "esp32-wifi-addrinfo": {
-      "size": 1239592,
+      "size": 1239593,
       "path": "esp32/wifi/firmware.addrinfo",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "b80d1616abc0522feeeac5f787de388cbd7adde0b5a99b656fcd8f399ecb7e9d"
+        "value": "63fac97fd9724c588992ee2f1bef6769bd23b8f1bc45e91d7824cbc3f20e5872"
       }
     },
     "esp32-bt-addrinfo": {
-      "size": 990756,
+      "size": 990757,
       "path": "esp32/bt/firmware.addrinfo",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "393c0dce1adef94fef420d237b7c3fd6911ebf61a7aef5b95f7d52f097a6e96a"
+        "value": "918def96c5d570ad05d838c1fee24c4bef6ad49cc1e31e87927c7415e6d127fd"
       }
     },
     "esp32-noradio-addrinfo": {
-      "size": 782008,
+      "size": 782009,
       "path": "esp32/noradio/firmware.addrinfo",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "8bd565970bdd6a5f6830d97465de45809726a615c34c246542943d0fe7b65dd2"
+        "value": "9c9d1200c2f9add2d1dea7d8173de52675e7ddc3f8b2ad843326bf78644ecd15"
       }
     },
     "esp32s3-wifi-addrinfo": {
-      "size": 1374727,
+      "size": 1374728,
       "path": "esp32s3/wifi/firmware.addrinfo",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "22ff0a1beb67ffb9919e3400a324abfe6ee21ed4c42b654260c4357a3d1a9b6d"
+        "value": "9a187a7bdcc32fbd17f8bace4a821473f089698cb4b88bfc8aa97acb8cfb44b0"
       }
     },
     "esp32s3-noradio-addrinfo": {
-      "size": 880980,
+      "size": 880981,
       "path": "esp32s3/noradio/firmware.addrinfo",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "982485ddc0f20f771f27f20760950a4a723a3e5ecf20cf5d361537a39fbc2a90"
+        "value": "2efc127a5f8dfe0bc057debb7292755b28ad20b826ec0d127cd0112b4f3a05fa"
       }
     },
     "esp32s3-wifi-octalpsram-addrinfo": {
-      "size": 1378722,
+      "size": 1378723,
       "path": "esp32s3/wifi-octalpsram/firmware.addrinfo",
       "signature": {
         "algorithm": "SHA2-256",
-        "value": "95a528e88dee917f545dc7504a843c1196b64d416464adc89af026db4e90e7c3"
+        "value": "5d83826752b3572eab4563b18fa0b3fea6979b56d0155af4c19ed4f7e0c21780"
       }
     }
   },
