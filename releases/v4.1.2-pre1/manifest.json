@@ -1,0 +1,471 @@
+{
+  "name": "FluidNC",
+  "version": "v4.1.2-pre1",
+  "source_url": "https://github.com/bdring/FluidNC/tree/v4.1.2-pre1",
+  "release_url": "https://github.com/bdring/FluidNC/releases/tag/v4.1.2-pre1",
+  "funding_url": "https://www.paypal.com/donate/?hosted_button_id=8DYLB6ZYYDG7Y",
+  "images": {
+    "esp32-wifi-firmware": {
+      "size": 1884880,
+      "offset": "0x10000",
+      "path": "esp32/wifi/firmware.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "d10288f156fd7e7caf6abe98a24fb66611a4740be8118eeaf0bd33d2bf08b2b5"
+      }
+    },
+    "esp32-wifi-4m-filesystem": {
+      "size": 196608,
+      "offset": "0x3d0000",
+      "path": "esp32/wifi/4m/littlefs.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "ea906d93cd614a620e1b5aaf86c066852f36dc84ebfe63843aee302ffc6e848a"
+      }
+    },
+    "esp32-4m-partitions": {
+      "size": 3072,
+      "offset": "0x8000",
+      "path": "esp32/4m/partitions.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "1ae446228d79cf83a4b83de41c33d1e01dc21a3557149d7da90fbcbfc303311d"
+      }
+    },
+    "esp32-bootloader": {
+      "size": 23520,
+      "offset": "0x1000",
+      "path": "esp32/bootloader.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "2d8c700ad2d27b419dc44c0bea82b6339664a4088dbed264f0be00e17bc4959d"
+      }
+    },
+    "esp32-bootapp": {
+      "size": 8192,
+      "offset": "0xe000",
+      "path": "esp32/boot_app0.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    },
+    "esp32-bt-firmware": {
+      "size": 1675280,
+      "offset": "0x10000",
+      "path": "esp32/bt/firmware.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "083f6c4ce8a0a67b62be0a59ebe91d34785015d3741581f46f09a59c3f51fb35"
+      }
+    },
+    "esp32-noradio-firmware": {
+      "size": 1074128,
+      "offset": "0x10000",
+      "path": "esp32/noradio/firmware.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "797675a99d39646ea6a787791338768b73c8fc0ded029b39d82432c2b76f2fec"
+      }
+    },
+    "esp32s3-wifi-firmware": {
+      "size": 2152896,
+      "offset": "0x10000",
+      "path": "esp32s3/wifi/firmware.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "d62412d1c7e81b00c59f3b5dd134a70570dfd592a04e0e439b83bca6f14b42c1"
+      }
+    },
+    "esp32s3-wifi-4m-filesystem": {
+      "size": 2031616,
+      "offset": "0x3d0000",
+      "path": "esp32s3/wifi/4m/littlefs.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "7c0a16f2bf37e05dd3db9ed62de933cedca7fa40f7784ae6dc66e71a44561f13"
+      }
+    },
+    "esp32s3-4m-partitions": {
+      "size": 3072,
+      "offset": "0x8000",
+      "path": "esp32s3/4m/partitions.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "3bfe2939b6cba1546fb25c865bc9c08ffae0e85d179a16223741778ee79653e9"
+      }
+    },
+    "esp32s3-bootloader": {
+      "size": 19984,
+      "offset": "0x0",
+      "path": "esp32s3/bootloader.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "3a06e81d78e928687d7acd8abcd069543a4413de4398e2e2940a97b3fc739fd8"
+      }
+    },
+    "esp32s3-bootapp": {
+      "size": 8192,
+      "offset": "0xe000",
+      "path": "esp32s3/boot_app0.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    },
+    "esp32s3-noradio-firmware": {
+      "size": 1256144,
+      "offset": "0x10000",
+      "path": "esp32s3/noradio/firmware.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "5414884f4402de8fe0b0fb73c95d377c98b2cf1b0f1f64a8ef6eadca6fb3be45"
+      }
+    },
+    "esp32s3-wifi-octalpsram-firmware": {
+      "size": 2155280,
+      "offset": "0x10000",
+      "path": "esp32s3/wifi-octalpsram/firmware.bin",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "49832102bd3e1f3581f14a227b58bb3ac67504f2e17bb20baa4871dbad007999"
+      }
+    }
+  },
+  "files": {
+    "WebUI-2": {
+      "size": 111625,
+      "controller-path": "/localfs/index.html.gz",
+      "path": "data/index-webui-2.html.gz",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "c745a87dadfe5dec6aff463442aacc8a72e09e233a2d3c009c9a513238be674d"
+      }
+    },
+    "WebUI-3": {
+      "size": 108449,
+      "controller-path": "/localfs/index.html.gz",
+      "path": "data/index-webui-3.html.gz",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "f87a05e4bf082d7951efb2d641782a51fabcf3f397226d91f33922ebc375084b"
+      }
+    },
+    "FigUI": {
+      "size": 155548,
+      "controller-path": "/localfs/index.html.gz",
+      "path": "data/index-figui.html.gz",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "84bbb29f10a2c5a0834b050dc2bfe7a00a43d551f37408ca9f905e6573c7ff4b"
+      }
+    }
+  },
+  "addrinfo": {
+    "esp32-wifi-addrinfo": {
+      "size": 1239598,
+      "path": "esp32/wifi/firmware.addrinfo",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "e974646e3ab63b128716abbafc0c5b1876a01ee95c1431aaebd83fbfcbc0afba"
+      }
+    },
+    "esp32-bt-addrinfo": {
+      "size": 990762,
+      "path": "esp32/bt/firmware.addrinfo",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "3f430e7658c09f9589da74459ef32a51a01731777b53fd9b2897986bc188e676"
+      }
+    },
+    "esp32-noradio-addrinfo": {
+      "size": 782014,
+      "path": "esp32/noradio/firmware.addrinfo",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "50c06f7cbacc9d3452322fa886642837dfee04e2c4ea7acdb39f073b93be5aa3"
+      }
+    },
+    "esp32s3-wifi-addrinfo": {
+      "size": 1374733,
+      "path": "esp32s3/wifi/firmware.addrinfo",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "0251387c3e7c64a351622aebf4a775c7e912d918b61a69a8c3dc29cc5b29b838"
+      }
+    },
+    "esp32s3-noradio-addrinfo": {
+      "size": 880986,
+      "path": "esp32s3/noradio/firmware.addrinfo",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "40e433a9fbe96d88292e9674b1a8bd0b93fcf276ec8f7322fa1f131e8f93f95b"
+      }
+    },
+    "esp32s3-wifi-octalpsram-addrinfo": {
+      "size": 1378728,
+      "path": "esp32s3/wifi-octalpsram/firmware.addrinfo",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "d05c1c3544343d59d4186ba8b0d9a0c5b6b70466fc4a51cb080b4ad3fbae6841"
+      }
+    }
+  },
+  "docs": {
+    "config-items": {
+      "size": 134685,
+      "path": "docs/config_items.yaml",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "88ec825c7163ab05ec1da47a50d7f8b9daaab97b1f756ee93fc3d2a74b375df1"
+      }
+    },
+    "config-items-json": {
+      "size": 137180,
+      "path": "docs/config_items.json",
+      "signature": {
+        "algorithm": "SHA2-256",
+        "value": "1793b225f2ce89c8dec7390ad3657661571e6bd6aabf26e2d6524e100e62fcb0"
+      }
+    }
+  },
+  "upload": {
+    "name": "upload",
+    "description": "Things you can upload to the file system",
+    "choice-name": "Upload group",
+    "choices": [
+      {
+        "name": "WebUI generation 2",
+        "description": "Add WebUI to local filesystem",
+        "files": [
+          "WebUI-2"
+        ]
+      },
+      {
+        "name": "WebUI generation 3",
+        "description": "Add WebUI to local filesystem",
+        "files": [
+          "WebUI-3"
+        ]
+      },
+      {
+        "name": "FigUI",
+        "description": "Add FigUI to local filesystem",
+        "files": [
+          "FigUI"
+        ]
+      }
+    ]
+  },
+  "installable": {
+    "name": "installable",
+    "description": "Things you can install",
+    "choice-name": "Processor type",
+    "choices": [
+      {
+        "name": "esp32",
+        "description": "ESP32-WROOM",
+        "choice-name": "Firmware variant",
+        "choices": [
+          {
+            "name": "wifi",
+            "description": "Supports WiFi and WebUI",
+            "compatible_psram": [
+              "none"
+            ],
+            "choice-name": "Installation type",
+            "choices": [
+              {
+                "name": "fresh-install",
+                "description": "Complete FluidNC installation, erasing all previous data",
+                "erase": true,
+                "images": [
+                  "esp32-4m-partitions",
+                  "esp32-bootloader",
+                  "esp32-bootapp",
+                  "esp32-wifi-firmware",
+                  "esp32-wifi-4m-filesystem"
+                ]
+              },
+              {
+                "name": "firmware-update",
+                "description": "Update FluidNC to latest firmware version, preserving previous filesystem data.",
+                "erase": false,
+                "images": [
+                  "esp32-bootloader",
+                  "esp32-bootapp",
+                  "esp32-wifi-firmware"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "bt",
+            "description": "Supports Bluetooth serial",
+            "compatible_psram": [
+              "none"
+            ],
+            "choice-name": "Installation type",
+            "choices": [
+              {
+                "name": "fresh-install",
+                "description": "Complete FluidNC installation, erasing all previous data",
+                "erase": true,
+                "images": [
+                  "esp32-4m-partitions",
+                  "esp32-bootloader",
+                  "esp32-bootapp",
+                  "esp32-bt-firmware"
+                ]
+              },
+              {
+                "name": "firmware-update",
+                "description": "Update FluidNC to latest firmware version, preserving previous filesystem data.",
+                "erase": false,
+                "images": [
+                  "esp32-bootloader",
+                  "esp32-bootapp",
+                  "esp32-bt-firmware"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "noradio",
+            "description": "Supports neither WiFi nor Bluetooth",
+            "compatible_psram": [
+              "none"
+            ],
+            "choice-name": "Installation type",
+            "choices": [
+              {
+                "name": "fresh-install",
+                "description": "Complete FluidNC installation, erasing all previous data",
+                "erase": true,
+                "images": [
+                  "esp32-4m-partitions",
+                  "esp32-bootloader",
+                  "esp32-bootapp",
+                  "esp32-noradio-firmware"
+                ]
+              },
+              {
+                "name": "firmware-update",
+                "description": "Update FluidNC to latest firmware version, preserving previous filesystem data.",
+                "erase": false,
+                "images": [
+                  "esp32-bootloader",
+                  "esp32-bootapp",
+                  "esp32-noradio-firmware"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "esp32s3",
+        "description": "ESP32-S3-WROOM-1",
+        "choice-name": "Firmware variant",
+        "choices": [
+          {
+            "name": "wifi",
+            "description": "Supports WiFi and WebUI",
+            "compatible_psram": [
+              "none",
+              "quad",
+              "octal"
+            ],
+            "choice-name": "Installation type",
+            "choices": [
+              {
+                "name": "fresh-install",
+                "description": "Complete FluidNC installation, erasing all previous data",
+                "erase": true,
+                "images": [
+                  "esp32s3-4m-partitions",
+                  "esp32s3-bootloader",
+                  "esp32s3-bootapp",
+                  "esp32s3-wifi-firmware",
+                  "esp32s3-wifi-4m-filesystem"
+                ]
+              },
+              {
+                "name": "firmware-update",
+                "description": "Update FluidNC to latest firmware version, preserving previous filesystem data.",
+                "erase": false,
+                "images": [
+                  "esp32s3-bootapp",
+                  "esp32s3-wifi-firmware"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "wifi-octalpsram",
+            "description": "Supports WiFi and WebUI, with Octal PSRAM enabled (for modules with Octal PSRAM, e.g. N8R8/N16R16V). Do not choose this if your configuration uses any of GPIO 33-37 -- they conflict with Octal PSRAM.",
+            "compatible_psram": [
+              "octal"
+            ],
+            "choice-name": "Installation type",
+            "choices": [
+              {
+                "name": "fresh-install",
+                "description": "Complete FluidNC installation, erasing all previous data",
+                "erase": true,
+                "images": [
+                  "esp32s3-4m-partitions",
+                  "esp32s3-bootloader",
+                  "esp32s3-bootapp",
+                  "esp32s3-wifi-octalpsram-firmware",
+                  "esp32s3-wifi-4m-filesystem"
+                ]
+              },
+              {
+                "name": "firmware-update",
+                "description": "Update FluidNC to latest firmware version, preserving previous filesystem data.",
+                "erase": false,
+                "images": [
+                  "esp32s3-bootapp",
+                  "esp32s3-wifi-octalpsram-firmware"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "noradio",
+            "description": "Does not support WiFi",
+            "compatible_psram": [
+              "none",
+              "quad",
+              "octal"
+            ],
+            "choice-name": "Installation type",
+            "choices": [
+              {
+                "name": "fresh-install",
+                "description": "Complete FluidNC installation, erasing all previous data",
+                "erase": true,
+                "images": [
+                  "esp32s3-4m-partitions",
+                  "esp32s3-bootloader",
+                  "esp32s3-bootapp",
+                  "esp32s3-noradio-firmware"
+                ]
+              },
+              {
+                "name": "firmware-update",
+                "description": "Update FluidNC to latest firmware version, preserving previous filesystem data.",
+                "erase": false,
+                "images": [
+                  "esp32s3-bootapp",
+                  "esp32s3-noradio-firmware"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
